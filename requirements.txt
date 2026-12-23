@@ -1,0 +1,14 @@
+# Runtime dependencies: none.
+#
+# The pipeline (preprocessing, vectorizers, classifiers, evaluation, audit) is
+# implemented against the Python 3.9+ standard library only, because Windows
+# Smart App Control on the target machine blocks the native DLLs shipped by
+# numpy / scipy / scikit-learn / pandas (WinError 4551).  See README section 2.
+#
+# Tests only:
+pytest>=7.0
+
+# Optional, for the scikit-learn version of the same experiment
+# (docs/sklearn_equivalent.md) on a machine where native wheels are allowed:
+# scikit-learn>=1.3
+# pandas>=2.0

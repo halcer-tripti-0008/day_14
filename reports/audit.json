@@ -1,0 +1,80 @@
+{
+  "class_imbalance_ratio": 3.7879,
+  "conflicting_groups": [
+    [
+      63,
+      257
+    ],
+    [
+      292,
+      295
+    ]
+  ],
+  "duplicate_groups": [
+    [
+      12,
+      165
+    ],
+    [
+      30,
+      293
+    ],
+    [
+      70,
+      133
+    ],
+    [
+      94,
+      150
+    ],
+    [
+      180,
+      208
+    ]
+  ],
+  "empty_descriptions": 3,
+  "exact_duplicate_groups": [
+    [
+      30,
+      293
+    ],
+    [
+      63,
+      257
+    ],
+    [
+      94,
+      150
+    ],
+    [
+      180,
+      208
+    ],
+    [
+      292,
+      295
+    ]
+  ],
+  "has_quality_problems": true,
+  "issues": [
+    "1 rows have no label",
+    "3 rows have an empty description",
+    "3 rows have fewer than 3 usable tokens",
+    "5 exact duplicate groups (5 redundant rows)",
+    "5 normalized duplicate groups (same text after normalization, same label)",
+    "2 groups carry conflicting labels - irreducible label noise"
+  ],
+  "label_counts": {
+    "account": 47,
+    "billing": 125,
+    "delivery": 33,
+    "technical": 93
+  },
+  "min_tokens": 3,
+  "missing_label_count": 1,
+  "n_rows": 299,
+  "short_descriptions": 3,
+  "warnings": [
+    "class imbalance 3.79:1 - report macro-F1 alongside accuracy"
+  ]
+}

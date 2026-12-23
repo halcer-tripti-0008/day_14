@@ -1,0 +1,24 @@
+Label audit
+============================================================
+rows: 299
+class counts:
+  billing        125  (41.9%)
+  technical       93  (31.2%)
+  account         47  (15.8%)
+  delivery        33  (11.1%)
+missing labels: 1
+empty descriptions: 3
+short descriptions (< 3 tokens): 3
+duplicate groups (same label): 5
+conflicting-label groups: 2
+majority/minority ratio: 3.79
+
+findings:
+  - 1 rows have no label
+  - 3 rows have an empty description
+  - 3 rows have fewer than 3 usable tokens
+  - 5 exact duplicate groups (5 redundant rows)
+  - 5 normalized duplicate groups (same text after normalization, same label)
+  - 2 groups carry conflicting labels - irreducible label noise
+warnings (design constraints, not defects):
+  - class imbalance 3.79:1 - report macro-F1 alongside accuracy

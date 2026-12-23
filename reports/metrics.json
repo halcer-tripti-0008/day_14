@@ -1,0 +1,500 @@
+{
+  "ambiguous_holdout": {
+    "accuracy": 0.833333,
+    "errors": [
+      {
+        "confidence": 0.836,
+        "predicted_label": "billing",
+        "text": "Order 48121 was charged twice and the parcel never arrived.",
+        "true_label": "delivery"
+      },
+      {
+        "confidence": 0.76,
+        "predicted_label": "billing",
+        "text": "The package for my subscription renewal is late again.",
+        "true_label": "delivery"
+      }
+    ],
+    "macro_f1": 0.8125,
+    "per_class": {
+      "account": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 3
+      },
+      "billing": {
+        "f1": 0.75,
+        "precision": 0.6,
+        "recall": 1.0,
+        "support": 3
+      },
+      "delivery": {
+        "f1": 0.5,
+        "precision": 1.0,
+        "recall": 0.333333,
+        "support": 3
+      },
+      "technical": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 3
+      }
+    },
+    "rows": 12
+  },
+  "cleaning": {
+    "dropped_conflict": 4,
+    "dropped_duplicate": 5,
+    "dropped_empty": 3,
+    "dropped_missing_label": 1,
+    "dropped_short": 3,
+    "input_rows": 299,
+    "output_rows": 283
+  },
+  "config": {
+    "classes": [
+      "account",
+      "billing",
+      "delivery",
+      "technical"
+    ],
+    "dataset_seed": 7,
+    "models": {
+      "bow_nb": {
+        "alpha": 1.0,
+        "vectorizer": "CountVectorizer(1,1)"
+      },
+      "dummy_most_frequent": {
+        "strategy": "most_frequent",
+        "type": "DummyClassifier"
+      },
+      "tfidf_logreg": {
+        "epochs": 300,
+        "vectorizer": "TfidfVectorizer(sublinear_tf=True)"
+      },
+      "tfidf_nb": {
+        "alpha": 0.3,
+        "vectorizer": "TfidfVectorizer(sublinear_tf=True)"
+      }
+    },
+    "preprocessing": {
+      "keep_numbers": true,
+      "lemmatize": true,
+      "lowercase": true,
+      "min_token_len": 2,
+      "remove_stopwords": true,
+      "replace_placeholders": true,
+      "stem": false,
+      "strip_accents": true
+    },
+    "split_seed": 42,
+    "test_rows": 71,
+    "test_size": 0.25,
+    "train_rows": 212
+  },
+  "cross_validation": {
+    "accuracy_scores": [
+      0.982456,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "fold_sizes": [
+      [
+        226,
+        57
+      ],
+      [
+        226,
+        57
+      ],
+      [
+        226,
+        57
+      ],
+      [
+        227,
+        56
+      ],
+      [
+        227,
+        56
+      ]
+    ],
+    "folds": 5,
+    "max_accuracy": 1.0,
+    "mean_accuracy": 0.996491,
+    "min_accuracy": 0.982456
+  },
+  "dataset": {
+    "class_counts_clean": {
+      "account": 45,
+      "billing": 119,
+      "delivery": 30,
+      "technical": 89
+    },
+    "class_counts_raw": {
+      "account": 47,
+      "billing": 125,
+      "delivery": 33,
+      "technical": 93
+    },
+    "label_distribution": {
+      "account": 45,
+      "billing": 119,
+      "delivery": 30,
+      "technical": 89
+    },
+    "path": "raw_tickets.csv",
+    "rows_clean": 283,
+    "rows_raw": 299,
+    "sha256": "b7d0a947c2506f8c7bffb49101745ca9ca7f9d30bf4c9f114e54abba2038b793"
+  },
+  "misclassified": {
+    "count": 1,
+    "holdout_count": 1,
+    "holdout_rows": 71,
+    "inspected": 1,
+    "source": "out_of_fold",
+    "total_rows": 283
+  },
+  "models": {
+    "bow_nb": {
+      "accuracy": 0.957746,
+      "confusion_matrix": {
+        "labels": [
+          "account",
+          "billing",
+          "delivery",
+          "technical"
+        ],
+        "matrix": [
+          [
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            19
+          ]
+        ]
+      },
+      "macro_f1": 0.969803,
+      "macro_precision": 0.977273,
+      "macro_recall": 0.965909,
+      "out_of_fold": {
+        "accuracy": 0.989399,
+        "macro_f1": 0.988091
+      },
+      "per_class": {
+        "account": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 11
+        },
+        "billing": {
+          "f1": 0.952381,
+          "precision": 0.909091,
+          "recall": 1.0,
+          "support": 30
+        },
+        "delivery": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 8
+        },
+        "technical": {
+          "f1": 0.926829,
+          "precision": 1.0,
+          "recall": 0.863636,
+          "support": 22
+        }
+      },
+      "weighted_f1": 0.957207
+    },
+    "dummy_most_frequent": {
+      "accuracy": 0.422535,
+      "confusion_matrix": {
+        "labels": [
+          "account",
+          "billing",
+          "delivery",
+          "technical"
+        ],
+        "matrix": [
+          [
+            0,
+            11,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            22,
+            0,
+            0
+          ]
+        ]
+      },
+      "macro_f1": 0.148515,
+      "macro_precision": 0.105634,
+      "macro_recall": 0.25,
+      "out_of_fold": {
+        "accuracy": 0.420495,
+        "macro_f1": 0.14801
+      },
+      "per_class": {
+        "account": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 11
+        },
+        "billing": {
+          "f1": 0.594059,
+          "precision": 0.422535,
+          "recall": 1.0,
+          "support": 30
+        },
+        "delivery": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 8
+        },
+        "technical": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 22
+        }
+      },
+      "weighted_f1": 0.251011
+    },
+    "tfidf_logreg": {
+      "accuracy": 0.985915,
+      "confusion_matrix": {
+        "labels": [
+          "account",
+          "billing",
+          "delivery",
+          "technical"
+        ],
+        "matrix": [
+          [
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            21
+          ]
+        ]
+      },
+      "macro_f1": 0.990088,
+      "macro_precision": 0.991935,
+      "macro_recall": 0.988636,
+      "out_of_fold": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      "per_class": {
+        "account": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 11
+        },
+        "billing": {
+          "f1": 0.983607,
+          "precision": 0.967742,
+          "recall": 1.0,
+          "support": 30
+        },
+        "delivery": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 8
+        },
+        "technical": {
+          "f1": 0.976744,
+          "precision": 1.0,
+          "recall": 0.954545,
+          "support": 22
+        }
+      },
+      "weighted_f1": 0.985867
+    },
+    "tfidf_nb": {
+      "accuracy": 0.985915,
+      "confusion_matrix": {
+        "labels": [
+          "account",
+          "billing",
+          "delivery",
+          "technical"
+        ],
+        "matrix": [
+          [
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            21
+          ]
+        ]
+      },
+      "macro_f1": 0.990088,
+      "macro_precision": 0.991935,
+      "macro_recall": 0.988636,
+      "out_of_fold": {
+        "accuracy": 0.996466,
+        "macro_f1": 0.993015
+      },
+      "per_class": {
+        "account": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 11
+        },
+        "billing": {
+          "f1": 0.983607,
+          "precision": 0.967742,
+          "recall": 1.0,
+          "support": 30
+        },
+        "delivery": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 8
+        },
+        "technical": {
+          "f1": 0.976744,
+          "precision": 1.0,
+          "recall": 0.954545,
+          "support": 22
+        }
+      },
+      "weighted_f1": 0.985867
+    }
+  },
+  "ngram_variants": {
+    "unigram": {
+      "macro_f1": 0.993015,
+      "vocabulary_size": 361
+    },
+    "unigram+bigram": {
+      "macro_f1": 1.0,
+      "vocabulary_size": 1078
+    },
+    "unigram+trigram": {
+      "macro_f1": 0.989296,
+      "vocabulary_size": 1917
+    }
+  },
+  "out_of_fold": {
+    "accuracy": 0.996466,
+    "macro_f1": 0.993015,
+    "per_class": {
+      "account": {
+        "f1": 0.989011,
+        "precision": 0.978261,
+        "recall": 1.0,
+        "support": 45
+      },
+      "billing": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 119
+      },
+      "delivery": {
+        "f1": 0.983051,
+        "precision": 1.0,
+        "recall": 0.966667,
+        "support": 30
+      },
+      "technical": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 89
+      }
+    },
+    "weighted_f1": 0.996456
+  },
+  "preprocessing_variants_macro_f1": {
+    "raw": 1.0,
+    "stopwords+lemma": 0.993015,
+    "stopwords+stem": 0.987586
+  }
+}

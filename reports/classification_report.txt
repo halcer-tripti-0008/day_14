@@ -1,0 +1,71 @@
+### dummy_most_frequent
+class       precision   recall       f1  support
+------------------------------------------------
+account         0.000    0.000    0.000       11
+billing         0.423    1.000    0.594       30
+delivery        0.000    0.000    0.000        8
+technical       0.000    0.000    0.000       22
+------------------------------------------------
+accuracy                          0.423       71
+macro avg       0.106    0.250    0.149       71
+weighted avg     0.179    0.423    0.251       71
+
+confusion matrix (account, billing, delivery, technical):
+  [0, 11, 0, 0]
+  [0, 30, 0, 0]
+  [0, 8, 0, 0]
+  [0, 22, 0, 0]
+
+### bow_nb
+class       precision   recall       f1  support
+------------------------------------------------
+account         1.000    1.000    1.000       11
+billing         0.909    1.000    0.952       30
+delivery        1.000    1.000    1.000        8
+technical       1.000    0.864    0.927       22
+------------------------------------------------
+accuracy                          0.958       71
+macro avg       0.977    0.966    0.970       71
+weighted avg     0.962    0.958    0.957       71
+
+confusion matrix (account, billing, delivery, technical):
+  [11, 0, 0, 0]
+  [0, 30, 0, 0]
+  [0, 0, 8, 0]
+  [0, 3, 0, 19]
+
+### tfidf_nb
+class       precision   recall       f1  support
+------------------------------------------------
+account         1.000    1.000    1.000       11
+billing         0.968    1.000    0.984       30
+delivery        1.000    1.000    1.000        8
+technical       1.000    0.955    0.977       22
+------------------------------------------------
+accuracy                          0.986       71
+macro avg       0.992    0.989    0.990       71
+weighted avg     0.986    0.986    0.986       71
+
+confusion matrix (account, billing, delivery, technical):
+  [11, 0, 0, 0]
+  [0, 30, 0, 0]
+  [0, 0, 8, 0]
+  [0, 1, 0, 21]
+
+### tfidf_logreg
+class       precision   recall       f1  support
+------------------------------------------------
+account         1.000    1.000    1.000       11
+billing         0.968    1.000    0.984       30
+delivery        1.000    1.000    1.000        8
+technical       1.000    0.955    0.977       22
+------------------------------------------------
+accuracy                          0.986       71
+macro avg       0.992    0.989    0.990       71
+weighted avg     0.986    0.986    0.986       71
+
+confusion matrix (account, billing, delivery, technical):
+  [11, 0, 0, 0]
+  [0, 30, 0, 0]
+  [0, 0, 8, 0]
+  [0, 1, 0, 21]

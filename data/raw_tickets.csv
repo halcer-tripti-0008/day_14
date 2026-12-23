@@ -1,0 +1,301 @@
+ticket_id,description,label
+T0000,I was charged twice for order 38839 in September. Please refund the duplicate charge. The payment page also returns an error when I retry.,billing
+T0001,My parcel for order 62497 has not arrived after 11 days.,delivery
+T0002,"Hi team, The shipment is stuck at the sorting facility for a week. The courier also lost the invoice for the parcel.",delivery
+T0003,Please  update my display name and profile picture Case C-75152.,account
+T0004,"Hi team, Your payments gateway times out whenever I check out. I ALSO need the invoice for the failed upload.",technical
+T0005,,billing
+T0006,The app crashes when I uploading a file larger than 10 MB. Thanks.,technical
+T0007,"Hi team, Why did my monthly bill increase from 52 to 72 dollars? This is blocking my work.",billing
+T0008,Audio is distorted during video calls on version 3.9.7.,technical
+T0009,"Hi team, The payment for order 34267 failed but the money was still deducted from my card.",billing
+T0010,Urgent: I was charged twice for order 27469 in May. Please refund the duplicate charge.,billing
+T0011,I  want to switch my billing cycle from monthly to annual. Thanks.,billing
+T0012,"  THE PACKAGE ARRIVED DAMAGED, THE BOX WAS CRUSHED.  !!  ",delivery
+T0013,Where can I download receipts for the last three months? Please help asap Case C-21790.,billing
+T0014,The  coupon code TRIAL30 was not applied to my last invoice.,billing
+T0015,I  want to enable two factor authentication on my account. Thanks.,account
+T0016,I need a copy of the invoice for my subscription renewal in April. Thanks.,billing
+T0017,I was chargedd twice for order 51774 in November. Please refund the duplicate charge.,billing
+T0018,The browser shows a blank white screen after SIGN in.,technical
+T0019,The dashboard takes more than 28 seconds to load every MORNING.,technical
+T0020,Search results are missing items that still exist in my library. Please help asap.,technical
+T0021,My parcel for order 93637 has not arrived after 27 days. The tracking page also shows a payment error. Thanks.,delivery
+T0022,Remove a teammate from our workspace and transfer ownership to me. The verification page also crashes on my phone. Please help asap.,account
+T0023,Push notificationss are not delivered to my phone anymore. The app also charged me twice for the export. Thanks.,technical
+T0024,The shipment is stuck at the sorting facility for a week.,delivery
+T0025,"I  was charged for a plan I cancelled last week, please reverse the transaction.",billing
+T0026,Urgent: The refund for the returned parcel never arrived on my card.,billing
+T0027,"Hi team, Sync between the desktop and mobile app stopped working since the last update.",technical
+T0028,I paid for express delivery but was billed for standard shipping. I also cannot log in to check the invoice.,billing
+T0029,The  coupon code BLACKFRIDAY was not applied to my last invoices.,billing
+T0030,"I  cannot reset my password, the reset email never arrives.",account
+T0031,I cannot ACCESS the account that holds all my invoices.,account
+T0032,Ticket imported from the legacy system without a queue.,
+T0033,I WANT to enable two factor authentication on my account. The verification page also crashes on my phone.,account
+T0034,"I was charged for a plan I cancelled last week, please reverse the transaction. Please help asap.",billing
+T0035,I want to switch my billing cycle from monthly to annual Case C-63600.,billing
+T0036,The  dashboard takes more than 12 seconds to load every morning.,technical
+T0037,The payments page shows an error when I try to update my card.,technical
+T0038,"I  cannot reset my password, the reset email never arrives Case C-59313.",account
+T0039,The app crashes when I upload a file larger than 10 MB.,technical
+T0040,My account was locked after too many failed login attemptss.,account
+T0041,Urgent:  WHY did my monthly bill increase from 60 to 80 dollars?,billing
+T0042,Where can I download receipts for the last three months? Case C-84734.,billing
+T0043,"Hi team, The payment page shows an error when I try to update my card. The app also charged me twice for the export Case C-54793.",technical
+T0044,I need to add a new admin user to the organization. The verification page also crashes on my phone.,account
+T0045,The courier left the packages at the wrong door.,delivery
+T0046,My account was locked after too many failed login attemptss. Please help asap.,account
+T0047,Urgent: The estimated delivery date keeps changing every day. Please help asap.,delivery
+T0048,I  want to switch my billing cycle from monthly to annual Case C-84117.,billing
+T0049,Please update the credit card on file for the billing profile of account ACC-6928.,billing
+T0050,"Hi team, Audio is distorted during video calls on version 4.2.1. Thanks.",technical
+T0051,My invoice for January shows 53 dollars but my plan costs 68 dollars. I also cannot log in to check the invoice.,billing
+T0052,Please change the delivery address for order 39019 before it ships. The courier also lost the invoice for the parcel. Please help asap.,delivery
+T0053,The  delivery fee on my invoice does not match the shipping confirmation. I also cannot log in to check the invoice.,billing
+T0054,My invoice for January shows 16 dollars but my plan costs 21 dollars. The payment page also returns an error when I retry.,billing
+T0055,Urgent:  Order 75946 was marked as returned but I never sent it back. The courier also lost the invoice for the parcel.,delivery
+T0056,Exporting the report to CSV produces an empty file Case C-78867.,technical
+T0057,"I was chargedd for a plan I cancelled last week, please reverse the transaction.",billing
+T0058,The login page returns errors 500 after I enter my password.,technical
+T0059,The delivery fee on my invoice does not match the shipping confirmation. This is blocking my work.,billing
+T0060,The login page returns error 500 after I enter my password Case C-77233.,technical
+T0061,Where can I download receipts for the last three months? Case C-67929.,billing
+T0062,Why did my monthly bill increase from 38 to 53 dollars?,billing
+T0063,Urgent: The browser shows a blank white screen after sign in.,account
+T0064,"Hi team, The payments for order 32376 failed but the money was still deducted from my card.",billing
+T0065,"Hi team, I want to switch my billing cycle from monthly to annual. Please help asap.",billing
+T0066,"	
+",billing
+T0067,Where  can I download receipts for the last three months? This is blocking my work.,billing
+T0068,I was charged twice for order 23943 in January. Please refund the duplicate charge.,billing
+T0069,Urgent: I want to enable two factor authentication on my account.,account
+T0070,Push   notifications   are not delivered to my phone anymore.,technical
+T0071,The payment for order 58852 failed but the money was still deducted from my card.,billing
+T0072,The login email for my account no longer exists.,account
+T0073,"Hi team, The tracking page says delivered but nothing was received. Thanks.",delivery
+T0074,My invoice for October shows 60 dollars but my plan costs 70 dollars. Thanks.,billing
+T0075,Audio is distorted during video calls on VERSION 5.0.0. Thanks.,technical
+T0076,Urgent: The coupon code SAVE10 was not applied to my last invoice.,billing
+T0077,Where can I download receipts for the last three months? Case C-67154.,billing
+T0078,My invoices for February shows 75 dollars but my plan costs 90 dollars.,billing
+T0079,I received the wrong item in my delivery. I also need to update the ADDRESS on my account.,delivery
+T0080,The browser shows a blank white screen after sign in. I also need the invoice for the failed upload. This is blocking my work.,technical
+T0081,"Hi  team, My invoices for July shows 88 dollars but my plan costs 103 dollars.",billing
+T0082,Urgent: I need a copy of the invoice for my subscription renewal in May. Thanks.,billing
+T0083,Urgent:  I cancelled my subscription but the delivery fee was still charged on my invoice.,billing
+T0084,I want to switch my billing cycle from monthly to annual. The invoice PDF also fails to download from the app. Please help asap.,billing
+T0085,The  payment for order 41920 failed but the money was still deducted from my card.,billing
+T0086,"I cannot reset my password, the reset email never arrives. The verification page also crashes on my phone.",account
+T0087,Sync between the desktop and mobile app stopped working since the last update. I also need the invoice for the failed upload.,technical
+T0088,The API returns 401 unauthorized even with a valid token. Thanks Case C-89985.,technical
+T0089,THE app crashes when I upload a file larger than 100 MB.,technical
+T0090,The verification link in the signup email has expired. The verification page also crashes on my phone. Please help asap.,account
+T0091,Audio is distorted during video calls on version 4.1.0. This is blocking my work.,technical
+T0092,The verification link in the signup email has expired. Thanks.,account
+T0093,"Hi team, Please change the delivery address for order 38940 before it ships. This is blocking my work.",delivery
+T0094,Exporting the report to CSV produces an empty file.,technical
+T0095,"HI team, I need a copy of the invoice for my subscription renewal in April.",billing
+T0096,The API returns 401 unauthorized even with a valid token. Thanks.,technical
+T0097,"Hi team, I paid for express delivery but was billed for standard shipping. The invoices PDF also fails to download from the app.",billing
+T0098,I paid for express delivery but was billed for standard shipping. Thanks Case C-88889.,billing
+T0099,I  need a copy of the invoice for my subscription renewal in January.,billing
+T0100,The courier left the packages at the wrong door Case C-84604.,delivery
+T0101,Urgent: Audio is distorted during VIDEO calls on version 4.1.0.,technical
+T0102,Why did my monthly bill increase from 48 to 63 dollars? The payment page also returns an error when I retry.,billing
+T0103,My billing account and my workspace account are NOT linked.,account
+T0104,"I cannot open the billing portal, the page keeps loading forever. Please help asap.",technical
+T0105,Please update the credit card on file for the billing profile of account ACC-7565. Thanks.,billing
+T0106,Please update the credit card on file for the billing profile of account ACC-5274.,billing
+T0107,Why did my monthly bill increase from 82 to 102 dollars? I also cannot log in to check the invoice.,billing
+T0108,The login page returns error 500 after I enter my password. My account was also locked while I was testing this.,technical
+T0109,Exporting the report to CSV produces an empty file. Thanks Case C-42997.,technical
+T0110,Please  update the credit card on file for the billing profile of account ACC-3369. The invoices PDF also fails to download from the app.,billing
+T0111,The login page returns error 500 after I enter my password. I also need the invoice for the failed upload.,technical
+T0112,Push notifications are not delivered to my phone anymore. This is blocking my work.,technical
+T0113,The delivery fee on my invoice does not match THE shipping confirmation. I also cannot log in to check the invoice. Please help asap.,billing
+T0114,My  invoice for February shows 22 dollars but my plan costs 37 dollars. Please help asap.,billing
+T0115,The app crashes when I upload a file larger than 10 MB. The app also charged me twice for the export.,technical
+T0116,The browser shows a blank white screen after sign in. I also need the invoice for the failed upload.,technical
+T0117,"Hi team, The shipment is stuck at the sorting facility for a week.",delivery
+T0118,Please  update the credit card on file for the billing profile of account ACC-3568.,billing
+T0119,Urgent: The coupon code WELCOME5 was not applied to my last invoices.,billing
+T0120,I need to change the owner of the subscription to another user. Please help asap.,account
+T0121,The refunds for the returned parcel never arrived on my card.,billing
+T0122,The API returns 401 unauthorized even with a valid token Case C-53363.,technical
+T0123,The estimated delivery date keeps changing every day.,delivery
+T0124,The dashboard takes more than 27 seconds to load every morning. Please help asap.,technical
+T0125,I need a copy of the invoice for my subscription renewal in October. This is blocking my work.,billing
+T0126,Your payments gateway times out whenever I check out. Thanks.,technical
+T0127,Urgent: I was charged twice for order 24838 in February. Please refund the duplicate charge. Thanks.,billing
+T0128,The API returns 401 unauthorized even with a valid token.,technical
+T0129,Search results are missing items that still exist in my library Case C-59654.,technical
+T0130,Urgent: Sync between the desktop AND mobile app stopped working since the last update.,technical
+T0131,I want to switch my billing cycle from monthly to annual.,billing
+T0132,Urgent: Remove a teammate from our workspace and transfer ownership to me.,account
+T0133,Push notifications are not delivered to my phone anymore.,technical
+T0134,Why did my monthly bill increase from 73 to 78 dollars? I ALSO cannot log in to check the invoice.,billing
+T0135,The API returns 401 unauthorized even with a valid token. Please help asap.,technical
+T0136,The  dashboard takes more than 3 seconds to load every morning. Thanks.,technical
+T0137,The delivery fee on my invoice does not match the shipping confirmation. Thanks.,billing
+T0138,Please update my display name and profile picture Case C-29811.,account
+T0139,I was charged twice for order 78623 in April. Please refund the duplicate charge. This is blocking my work.,billing
+T0140,Urgent: I need a copy of the invoice for my subscription renewal in July. The payment page also returns an error when I retry.,billing
+T0141,Urgent: Please update the credit card on file for the billing profile of account ACC-1934. I also cannot log in to check the invoice.,billing
+T0142,The  refund for the returned parcel never arrived on my card.,billing
+T0143,The browser shows a blank white screen after sign in Case C-42930.,technical
+T0144,Please update my display name and profile picture Case C-82491.,account
+T0145,"Hi team, Sync between the desktop and mobile app stopped working since the last update. I also need the invoices for the failed upload. Thanks.",technical
+T0146,Please update the credit card on file for the billing profile of account ACC-5858.,billing
+T0147,Urgent: Please schedule a redelivery for Saturday morning.,delivery
+T0148,The app crashes when I upload a file larger than 25 MB.,technical
+T0149,"I cannot open the billing portal, the page keeps loading FOREVER.",technical
+T0150,Exporting the report to CSV produces an empty file.,technical
+T0151,My invoiced for October shows 86 dollars but my plan costs 106 dollars.,billing
+T0152,"Urgent: I was charged for a plan I cancelled last week, please reverse the transaction. The payment page also returns an error when I retry. This is blocking my work.",billing
+T0153,The dashboard takes more than 29 seconds to load every morning.,technical
+T0154,Urgent:  Why did my monthly bill increase from 85 to 90 dollars? This is blocking my work.,billing
+T0155,Urgent: Why did my monthly bill increase from 50 to 65 dollars?,billing
+T0156,"Hi team, I received the wrong item in my delivery. Thanks.",delivery
+T0157,The coupon code LOYAL20 WAS not applied to my last invoices.,billing
+T0158,The payment for order 62387 failed but the money was still deducted from my card. The payment page also returns an error when I retry.,billing
+T0159,The dashboard takes more than 4 seconds to load every morning Case C-72309.,technical
+T0160,"I was charged for a plan I cancelled last week, please reverse the transaction. I also cannot log in to check the invoices.",billing
+T0161,Audio is distorted during video calls on version 3.9.7. Please help asap.,technical
+T0162,Urgent: I received the wrong item in my deliveries.,delivery
+T0163,I  was charged twice for order 66368 in July. Please refund the duplicate charge.,billing
+T0164,I was charged twice for order 28979 in February. Please refund the duplicate charge.,billing
+T0165,"The package arrived damaged, the box was crushed.",delivery
+T0166,"Hi team, Search results are missing items that still exist in my library.",technical
+T0167,Urgent: Remove a teammate from our workspace and transfer ownership to me Case C-46065.,account
+T0168,The invoice download button in the app does nothing. This is blocking my work.,technical
+T0169,Urgent: Why did my monthly bill increase from 83 to 98 dollars?,billing
+T0170,The login page returns error 500 after I enter my password Case C-10449.,technical
+T0171,Urgent: The courier left the package at the wrong door. Please help asap.,delivery
+T0172,"Hi team, The coupon code TRIAL30 was not applied to my last invoice.",billing
+T0173,The  refunded for the returned parcel never arrived on my card. This is blocking my work.,billing
+T0174,Where  can I download receipts for the last three months?,billing
+T0175,The app crashes when I upload a file larger than 250 MB.,technical
+T0176,I was charged twice for order 35449 in February. Please refund the duplicate charge.,billing
+T0177,"Hi team, I cancelled my subscription but the delivery fee was still chargingd on my invoice.",billing
+T0178,The dashboard takes more than 4 seconds to load every morning.,technical
+T0179,I paid for express delivery but was billed for standard shipping. Please help asap.,billing
+T0180,My invoice for July shows 34 dollars but my plan costs 54 dollars.,billing
+T0181,Urgent: My account was locked after too many failed login attemptss. Thanks.,account
+T0182,"Hi team, I want to switch my billing cycle from monthly to annual. This is blocking my work.",billing
+T0183,Urgent: I cannot access the account that holds all my invoicess. The verification page also crashes on my phone. This is blocking my work.,account
+T0184,help,technical
+T0185,The browser shows a blank white screen after sign in Case C-40253.,technical
+T0186,Urgent: I need to add a new admin user to the organization.,account
+T0187,The payments page shows an error when I try to update my card. Please help asap.,technical
+T0188,"Hi  team, Order 47946 was marked as returned but I never sent it back.",delivery
+T0189,"Hi team, The payment page shows an error when I try to update my card. The app also charged me twice for the export.",technical
+T0190,"Hi  team, How do I merge two accounts that use different email addresses?",account
+T0191,Exporting  the report to CSV produces an empty file. Thanks.,technical
+T0192,"The  package arrived damaged, the box was crushed. The tracking page also SHOWS a payment errors.",delivery
+T0193,Search results are missing items that still exist in my library Case C-24991.,technical
+T0194,The login page returns error 500 after I enter my password Case C-16560.,technical
+T0195,Push  notifications are not delivered to my phone anymore Case C-44625.,technical
+T0196,refund,billing
+T0197,My invoice for October shows 90 dollars but my plan costs 105 dollars. Thanks.,billing
+T0198,I paid for express delivery but was billed for standard shipping.,billing
+T0199,Please update the credit card on file for the billing profile of account ACC-5238.,billing
+T0200,Urgent: Sync between the desktop and mobile app stopped working since the last update Case C-65079.,technical
+T0201,Your payment gateway times out whenever I check out. Thanks.,technical
+T0202,The delivery fee on my invoice does not match the shipping confirmation.,billing
+T0203,"Hi team, Search results are missing items that still exist in my library Case C-72878.",technical
+T0204,"The package arrived damaged, the box was crushed. The tracking page also shows a payment error. Please help asap.",delivery
+T0205,"Hi team, The estimated delivery date keeps changing every day. The tracking page also SHOWS a payment error. Thanks.",delivery
+T0206,Urgent: Delete my account and all personal data associated with it Case C-17128.,account
+T0207,Please CHANGE the email address linked to my profile. This is blocking my work.,account
+T0208,My invoice for July shows 34 dollars but my plan costs 54 dollars.,billing
+T0209,"I cannot resets my password, the reset email never arrives.",account
+T0210,The invoice download button in the app does nothing. I also need the invoice for the failed upload. Please help asap.,technical
+T0211,The API returns 401 unauthorized even with a valid token Case C-77660.,technical
+T0212,The  login PAGE returns error 500 after I enter my password. This is blocking my work.,technical
+T0213,Urgent: The payment for order 20548 failed but the money was still deducted from my card. I also cannot log in to check the invoice.,billing
+T0214,The coupon code LOYAL20 was not applied to my last invoice. The invoice PDF also fails to download from the app.,billing
+T0215,I cancelled my subscription but the delivery fee was still charged on my invoice. Please help asap.,billing
+T0216,Please update the credit card on file for the billing profile of account ACC-9784. Please help asap.,billing
+T0217,I need to change the owner of the subscriptions to another user.,account
+T0218,"Hi  team, I cancelled my subscription but the delivery fee was still charged on my invoice.",billing
+T0219,"I cannot open the billing portal, the page keeps loading forever. Thanks.",technical
+T0220,I cancelled my subscription but the delivery fee was still charged on my invoice. Thanks.,billing
+T0221,The deliveries fee on my invoice does not match the shipping confirmation. The invoice PDF also fails to download from the app.,billing
+T0222,Please update the credit card on file for the billing profile of account ACC-5641. The invoice PDF also fails to download from the app. Please help asap.,billing
+T0223,My invoice for November shows 74 dollars but my plan costs 84 dollars. I also cannot log in to check the invoice.,billing
+T0224,Urgent: Your payment gateway times out whenever I check out. This is blocking my work.,technical
+T0225,How DO I merge two accounts that use different email addresses? This is blocking my work.,account
+T0226,The invoiced download button in the app does nothing. Thanks.,technical
+T0227,"Urgent: I cannot open the billing portal, the page keeps loading forever.",technical
+T0228,Sync between the desktop and mobile app stopped working since the last update.,technical
+T0229,The coupon code BLACKFRIDAY was not applied to my last invoice.,billing
+T0230,The  tracking page says delivered but nothing was received.,delivery
+T0231,Exporting  the report to CSV produces an empty FILE. Thanks Case C-52408.,technical
+T0232,broken,delivery
+T0233,Order 33205 was marked AS returned but I never sent it back.,delivery
+T0234,I  want to switch my BILLING cycle from monthly to annual. This is blocking my work.,billing
+T0235,"Hi team, The payment for order 23817 failed but the money was still deducted from my card.",billing
+T0236,"I was charged for a plan I cancelled last week, please reverse the transaction. The invoice PDF also fails to download from the app. This is blocking my work.",billing
+T0237,   ,billing
+T0238,The refunded for the returned parcel never arrived on my card.,billing
+T0239,The verification link in the signup email has expired. The verification page also crashes on my phone. This is blocking my work.,account
+T0240,The coupon code BLACKFRIDAY was not applied to my last invoice. This is blocking my work.,billing
+T0241,"Hi team, Please schedule a redelivery for Saturday morning.",delivery
+T0242,Exporting the report to CSV produces an empty file Case C-80915.,technical
+T0243,Please change the delivery address for order 18220 before it ships. I also need to update the address on my account.,delivery
+T0244,The  tracking page says delivered but nothing was received. This is blocking my work.,delivery
+T0245,"Hi team, Please schedule a redelivery for Saturday morning Case C-63228.",delivery
+T0246,The  login email for my account no longer exists. I also need the invoice attached to the new login. Please help asap.,account
+T0247,"Hi  team, Push notifications are not delivered to my phone anymore Case C-11705.",technical
+T0248,I cancelled my subscription but the delivery fee was still charged on my invoice.,billing
+T0249,Search  results are missing items that still exist in my LIBRARY.,technical
+T0250,Sync between the desktop and mobile app stopped working since the last update. My account was also locked while I was testing this.,technical
+T0251,"Urgent: I was CHARGED for a plan I cancelled last week, please reverse the transaction.",billing
+T0252,Audio is distorted during video calls on version 4.1.0. My account was also locked while I was testing this.,technical
+T0253,The payment for order 75981 failed but the money was still deducted from my card.,billing
+T0254,Please update my display name and profile picture.,account
+T0255,I need a copy of the invoice for my subscriptions renewal in March.,billing
+T0256,"Hi  team, Remove a teammate from our workspace and transfer ownership to me.",account
+T0257,Urgent: The browser shows a blank white screen after sign in.,technical
+T0258,The login page returns error 500 after I enter my password.,technical
+T0259,I want to switch my billing cycle from monthly to annual Case C-66844.,billing
+T0260,I need to add a new admin user to the organization.,account
+T0261,Please change the email address linked to my profile. The verification page also crashes on my phone. Thanks.,account
+T0262,Exporting the report to CSV produces an empty file Case C-34548.,technical
+T0263,How do I merge two accounts that use different email addresses?,account
+T0264,Urgent: How do I merge two accounts that use different email addresses?,account
+T0265,My billing account and my workspace account are not linked. The verification page also crasheses on my phone.,account
+T0266,Please  change the email address linked to my profile. Please help asap.,account
+T0267,The app crashes when I upload a file larger than 50 MB. I also need the invoice for the FAILED upload. Thanks.,technical
+T0268,The browser shows a blank white screen after sign in. Please help asap.,technical
+T0269,Where can I download receipts for the last three months? Please help asap.,billing
+T0270,My parcel for order 71278 has not arrived after 22 days.,delivery
+T0271,Search results are missing items that still exist in my library. My account was also locked while I was testing this.,technical
+T0272,I  was charged twice for order 74599 in April. Please refund the duplicate charge. The invoice PDF also fails to download from the app.,billing
+T0273,Urgent: The invoice download button in the app does nothing.,technical
+T0274,"I was chargingd for a plan I cancelled last week, please reverse the transaction. Thanks.",billing
+T0275,The payment for order 61720 failed but the money was still deducted from my card. Please help asap.,billing
+T0276,Why did my monthly bill increase from 91 to 96 dollars?,billing
+T0277,"I was charged for a plan I cancelled last week, please reverse the transaction. This is blocking my work.",billing
+T0278,"Hi  team, Sync between the desktop and mobile app stopped working since the last update. I also need the invoice for the failed upload. This is blocking my work.",technical
+T0279,"Hi  team, Delete my account AND all personal data associated with it. Please help asap.",account
+T0280,"Hi team, Push notifications are not delivered to my phone anymore.",technical
+T0281,I paid for express delivery but was billed for standard shipping. Thanks.,billing
+T0282,Please change the email address linked to my profile.,account
+T0283,I need a copy of the invoice for my subscription renewal in April.,billing
+T0284,Push notifications are not delivered to my phone anymore Case C-23079.,technical
+T0285,The dashboard takes more than 21 seconds to load every morning. Please help asap.,technical
+T0286,Urgent: I want to enable two factor authentication on my account. I also need the invoice attached to the new login.,account
+T0287,"Hi team, Where can I download receipts for the last three months?",billing
+T0288,Urgent: The payment for order 94526 failed but the money was still deducted from my card.,billing
+T0289,The app crashes when I upload a file larger than 250 MB. Please help asap.,technical
+T0290,My account was LOCKED after too many failed login attemptss Case C-23733.,account
+T0291,The API returns 401 unauthorized even with a valid token Case C-26313.,technical
+T0292,I need a copy of the invoice for my subscription renewal in September.,delivery
+T0293,"I  cannot reset my password, the reset email never arrives.",account
+T0294,Where can I download receipts for the last three months? Thanks.,billing
+T0295,I need a copy of the invoice for my subscription renewal in September.,billing
+T0296,I need a copy of the invoice for my subscriptions renewal in July.,billing
+T0297,Urgent: Delete my account and all personal data associated with it.,account
+T0298,The refund for the returned parcel never arrived on my card. Thanks.,billing
